@@ -1,0 +1,15 @@
+﻿Build started at 1:08...
+1>------ Build started: Project: MusicLibraryApp.Domain, Configuration: Debug Any CPU ------
+1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>MusicLibraryApp.Domain -> D:\projects\MusicLibraryApp\MusicLibraryApp.Domain\bin\Debug\net9.0\MusicLibraryApp.Domain.dll
+2>------ Build started: Project: MusicLibraryApp.Application, Configuration: Debug Any CPU ------
+2>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+2>MusicLibraryApp.Application -> D:\projects\MusicLibraryApp\MusicLibraryApp.Application\bin\Debug\net9.0\MusicLibraryApp.Application.dll
+3>------ Build started: Project: MusicLibraryApp.Infrastructure, Configuration: Debug Any CPU ------
+3>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+3>MusicLibraryApp.Infrastructure -> D:\projects\MusicLibraryApp\MusicLibraryApp.Infrastructure\bin\Debug\net9.0\MusicLibraryApp.Infrastructure.dll
+4>------ Build started: Project: MusicLibraryApp.Web, Configuration: Debug Any CPU ------
+4>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+4>MusicLibraryApp.Web -> D:\projects\MusicLibraryApp\MusicLibraryApp.Web\bin\Debug\net9.0\MusicLibraryApp.Web.dll
+========== Build: 4 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 1:08 and took 03,371 seconds ==========
